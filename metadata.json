@@ -1,0 +1,5 @@
+{
+  "name": "Tổng hợp văn bản bằng AI",
+  "description": "Hệ thống tự động hóa quy trình xử lý văn bản, trích xuất thông tin và tổng hợp hồ sơ công việc sử dụng Gemini AI.",
+  "requestFramePermissions": []
+}
